@@ -47,11 +47,6 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: JorisJonkers-dev/github-workflows/actions/setup-package-proxy@v1
-        with:
-          token: ${{ secrets.PACKAGES_PROXY_TOKEN }}
-          require-package-proxy: true
-
       - name: Install YAML parser
         run: |
           python3 -m venv .venv-yaml
